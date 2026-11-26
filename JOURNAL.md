@@ -6,11 +6,11 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/cmv5fo6ju0ikm01n06x4v2pb3)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> Basic drive train needed for a robot.
+> Basic drive train needed for a robot. Built using Onshape and various tools within the software. Assembled drivetrain together after designing it in a part studio.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 2 | 15h | 1 |
+| Week 2 | Tier 1 | 15h | 1 |
 
 ## Contents
 
